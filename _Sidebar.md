@@ -1,1 +1,1 @@
-<http://liris-pleiad.github.io/libcrn>
+API: <http://liris-pleiad.github.io/libcrn>
